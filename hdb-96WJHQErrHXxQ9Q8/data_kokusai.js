@@ -2110,7 +2110,7 @@ DATA.surveys = {
   common: [
     { card: "fec", year: "2026年度", n: 96, vals: [4.17, 4.35, 3.68], note: "「思っていた以上に話せた」74%", src: "D:english_camp_report.html（集計レポート）" },
     { card: "bec", year: "2026年度", n: 104, vals: [4.43, 4.03, 3.35], note: "話す自信は組で差がある（1組 3.67／2組 3.12）", src: "D:2026 Boost up English Camp 事後アンケート 分析レポート.docx" },
-    { card: "tgg", year: "2026年度", n: null, vals: [null, null, null], note: "集計値は未登録（回答シートが Drive 上で見つかっていない）", src: "H:2026-11-02 Muse確認" },
+    { card: "tgg", year: "2026年度", n: 64, vals: [3.91, 3.62, 3.30], note: "参加129名のうち64名が回答（2026-11-09〜11-15に集計）", src: "D:国際教育プログラム 振り返り（2026 TOKYO GLOBAL GATEWAY）（回答）" },
     { card: "letschat", year: "2025年度", n: 4, vals: [5.00, 4.50, 3.00], note: "回答が4件のみのため参考値。2026年度分は最終回（11/28）の後に集計する", src: "D:国際教育プログラム 振り返り（Let's Chat in English!J2025）（回答）" },
     { card: "letschat", year: "2026年度", n: 6, vals: [4.83, 3.83, 4.17], note: "回答が6件のみのため参考値。最終回（11/28）後の集計", src: "D:国際教育プログラム 振り返り（Let's Chat in English!J2026）" },
     { card: "ireland", year: "2026年度", n: 27, vals: [4.07, 4.37, 3.67], note: "満足度は成果の定義の目標（4.5）に届いていない（5が13件、2〜3が8件）", src: "D:国際教育プログラム 振り返り（アイルランドサマープログラム2026）（回答）" },
